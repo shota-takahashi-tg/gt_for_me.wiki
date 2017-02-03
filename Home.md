@@ -1,3 +1,3 @@
-[[環境構築|buildingEnv]]
-
-[[備忘録|memorandum]]
+[[tmpTasks|ひとまずタスクまとめ]]
+[[環境構築]]
+[[備忘録]]

@@ -4,6 +4,7 @@ Welcome to the gt_for_me wiki!
 
 ## 環境構築良さそう
 http://qiita.com/koichirokamoto/items/5b7bb5e32aca6c4ca14a
+http://qiita.com/koki_cheese/items/216fe73caf958db34aa2
 
 ## Angular2
 http://qiita.com/syou007/items/7c7aa7348518c367c3ad
